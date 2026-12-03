@@ -2,7 +2,7 @@
 
 > **Start with ₹10,000. Navigate 10 real business scenarios. Learn what it actually takes.**
 
-A full-stack business simulation game where players make real financial decisions, face consequences, and unlock business concepts — all through gameplay, not lectures. Built as a BTech CSE final-year project on the topic: *Gaming Built Around Business Simulation*.
+A full-stack business simulation game where players make real financial decisions, face consequences, and unlock business concepts — all through gameplay, not lectures. Built as a BTech CSE final-year project on the topic: *Gaming Built Around Business Simulation*.....
 
 ---
 
